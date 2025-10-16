@@ -1,0 +1,588 @@
+{% extends "base.html" %}
+
+{% block title %}Evento 2026 - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Evento Paixão de Cristo de Maracanaú 2026: 2 e 3 de abril, com espetáculo cênico, festival de música, formação artística e feira livre. Evento gratuito e acessível.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero-title">Evento 2026</h1>
+                <p class="hero-subtitle">2 e 3 de Abril de 2026</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2</span>
+                        <span class="stat-label">Dias de Evento</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Atividades Principais</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">30.000</span>
+                        <span class="stat-label">Público Esperado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Informações Gerais -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Informações do Evento</h2>
+                <p class="section-subtitle">
+                    O maior espetáculo a céu aberto da região, com uma programação 
+                    diversificada que inclui teatro, música, formação e economia criativa.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="info-card text-center">
+                    <i class="fas fa-calendar-alt fa-3x text-primary mb-3"></i>
+                    <h5>Data</h5>
+                    <p class="text-muted">2 e 3 de Abril de 2026</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="info-card text-center">
+                    <i class="fas fa-map-marker-alt fa-3x text-primary mb-3"></i>
+                    <h5>Local</h5>
+                    <p class="text-muted">Maracanaú - Ceará<br><small>Local específico a ser definido</small></p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="info-card text-center">
+                    <i class="fas fa-clock fa-3x text-primary mb-3"></i>
+                    <h5>Horário</h5>
+                    <p class="text-muted">18h às 22h<br><small>Programação completa em breve</small></p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="info-card text-center">
+                    <i class="fas fa-ticket-alt fa-3x text-primary mb-3"></i>
+                    <h5>Ingresso</h5>
+                    <p class="text-muted">100% Gratuito<br><small>Acesso livre para todos</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Planta 3D do Evento -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Estrutura do Evento</h2>
+                <p class="section-subtitle">
+                    Conheça a planta 3D do evento 2026, com todas as áreas e estruturas 
+                    que compõem este grande espetáculo cultural.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-8 mx-auto">
+                <div class="event-layout">
+                    <img src="{{ url_for('static', filename='images/planta-3d.jpg') }}" 
+                         alt="Planta 3D do evento Paixão de Cristo de Maracanaú 2026" 
+                         class="img-fluid rounded shadow-lg mb-4">
+                    
+                    <!-- Legendas das áreas -->
+                    <div class="row">
+                        <div class="col-lg-6 mb-3">
+                            <div class="layout-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #8B0000;"></div>
+                                    <span>Palco Principal - Espetáculo Cênico</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #DAA520;"></div>
+                                    <span>Palco Musical - Festival de Música</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #228B22;"></div>
+                                    <span>Área de Formação Artística</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 mb-3">
+                            <div class="layout-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #FF6347;"></div>
+                                    <span>Feira Livre</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #4169E1;"></div>
+                                    <span>Área de Alimentação</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #9370DB;"></div>
+                                    <span>Estacionamento</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Programação Detalhada -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Programação Detalhada</h2>
+                <p class="section-subtitle">
+                    Confira a programação completa do evento, com horários e atividades 
+                    para toda a família.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <!-- Dia 1 - 2 de Abril -->
+            <div class="col-lg-6 mb-5">
+                <div class="day-schedule">
+                    <h3 class="h4 text-primary mb-4">
+                        <i class="fas fa-calendar-day me-2"></i>Dia 1 - 2 de Abril
+                    </h3>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">18:00</div>
+                        <div class="schedule-content">
+                            <h5>Abertura Oficial</h5>
+                            <p class="text-muted">Cerimônia de abertura com autoridades e apresentações especiais</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">18:30</div>
+                        <div class="schedule-content">
+                            <h5>Festival de Música</h5>
+                            <p class="text-muted">Apresentações de artistas locais no palco musical</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">19:30</div>
+                        <div class="schedule-content">
+                            <h5>Espetáculo Cênico</h5>
+                            <p class="text-muted">Primeira apresentação da Paixão de Cristo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">21:00</div>
+                        <div class="schedule-content">
+                            <h5>Feira Livre</h5>
+                            <p class="text-muted">Exposição de produtos locais e artesanato</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dia 2 - 3 de Abril -->
+            <div class="col-lg-6 mb-5">
+                <div class="day-schedule">
+                    <h3 class="h4 text-primary mb-4">
+                        <i class="fas fa-calendar-day me-2"></i>Dia 2 - 3 de Abril
+                    </h3>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">18:00</div>
+                        <div class="schedule-content">
+                            <h5>Formação Artística</h5>
+                            <p class="text-muted">Cursos e workshops de iniciação teatral</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">19:00</div>
+                        <div class="schedule-content">
+                            <h5>Festival de Música</h5>
+                            <p class="text-muted">Segunda rodada de apresentações musicais</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">20:00</div>
+                        <div class="schedule-content">
+                            <h5>Espetáculo Cênico</h5>
+                            <p class="text-muted">Segunda apresentação da Paixão de Cristo</p>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time">21:30</div>
+                        <div class="schedule-content">
+                            <h5>Encerramento</h5>
+                            <p class="text-muted">Cerimônia de encerramento e agradecimentos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Atividades Principais -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Atividades Principais</h2>
+                <p class="section-subtitle">
+                    Quatro atividades principais compõem o evento, cada uma com sua 
+                    importância e público específico.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ url_for('static', filename='images/atividade-espetaculo.jpg') }}" 
+                             alt="Espetáculo cênico da Paixão de Cristo" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activity-content">
+                        <h4>O Espetáculo Cênico</h4>
+                        <p>
+                            A atração principal do evento, com uma montagem teatral 
+                            profissional da Paixão de Cristo, envolvendo dezenas de atores 
+                            e uma produção de alta qualidade.
+                        </p>
+                        <a href="{{ url_for('main.espetaculo') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ url_for('static', filename='images/atividade-festival.jpg') }}" 
+                             alt="Festival de música com artistas locais" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activity-content">
+                        <h4>Festival de Música</h4>
+                        <p>
+                            Palco dedicado aos talentos musicais locais, promovendo 
+                            a música regional e oferecendo espaço para artistas 
+                            independentes se apresentarem.
+                        </p>
+                        <a href="{{ url_for('main.festival') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ url_for('static', filename='images/atividade-formacao.jpg') }}" 
+                             alt="Cursos de formação artística" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activity-content">
+                        <h4>Formação Artística</h4>
+                        <p>
+                            Cursos de iniciação teatral para jovens e adultos, 
+                            promovendo a educação através da arte e 
+                            desenvolvendo talentos locais.
+                        </p>
+                        <a href="{{ url_for('main.formacao') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ url_for('static', filename='images/atividade-feira.jpg') }}" 
+                             alt="Feira livre com produtores locais" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activity-content">
+                        <h4>Feira Livre</h4>
+                        <p>
+                            Espaço para produtores locais e artesãos exporem 
+                            seus trabalhos, promovendo a economia criativa 
+                            e o empreendedorismo local.
+                        </p>
+                        <a href="{{ url_for('main.feira') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Informações Práticas -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Informações Práticas</h2>
+                <p class="section-subtitle">
+                    Tudo que você precisa saber para aproveitar ao máximo o evento.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-parking fa-3x text-primary mb-3"></i>
+                    <h5>Estacionamento</h5>
+                    <p>Estacionamento gratuito disponível próximo ao local do evento, com segurança e sinalização adequada.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-utensils fa-3x text-primary mb-3"></i>
+                    <h5>Alimentação</h5>
+                    <p>Área de alimentação com food trucks e barracas locais oferecendo comidas típicas e opções variadas.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-wheelchair fa-3x text-primary mb-3"></i>
+                    <h5>Acessibilidade</h5>
+                    <p>Evento totalmente acessível, com rampas, banheiros adaptados e área reservada para cadeirantes.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                    <h5>Segurança</h5>
+                    <p>Equipe de segurança presente durante todo o evento, com suporte médico e pontos de apoio.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-umbrella fa-3x text-primary mb-3"></i>
+                    <h5>Preparação</h5>
+                    <p>Recomenda-se levar protetor solar, água e roupas confortáveis. Evento acontece mesmo com chuva leve.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-practical">
+                    <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+                    <h5>Comunicação</h5>
+                    <p>Acompanhe as atualizações através do site oficial e redes sociais do evento.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Patrocínio -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Apoie Este Evento</h2>
+                <p class="lead mb-4">
+                    O evento é realizado com o apoio da Lei de Incentivo à Cultura 
+                    (PRONAC 255599), oferecendo benefícios fiscais para empresas patrocinadoras.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <div class="sponsor-benefit">
+                            <i class="fas fa-percentage fa-2x mb-2"></i>
+                            <h5>Isenção Fiscal</h5>
+                            <p class="small">Dedução integral no IRPJ</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <div class="sponsor-benefit">
+                            <i class="fas fa-bullhorn fa-2x mb-2"></i>
+                            <h5>Marketing de Marca</h5>
+                            <p class="small">Visibilidade em todas as estruturas</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <div class="sponsor-benefit">
+                            <i class="fas fa-handshake fa-2x mb-2"></i>
+                            <h5>Responsabilidade Social</h5>
+                            <p class="small">Apoio à cultura local</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="{{ url_for('main.patrocinador') }}" class="btn btn-light btn-lg mt-4">
+                    <i class="fas fa-handshake me-2"></i>Seja um Patrocinador
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.info-card {
+    padding: 2rem 1rem;
+    border-radius: var(--border-radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.layout-legend {
+    background: var(--light-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    margin-right: 0.75rem;
+}
+
+.day-schedule {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.schedule-item {
+    display: flex;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.schedule-time {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    margin-right: 1rem;
+    min-width: 80px;
+    text-align: center;
+}
+
+.schedule-content h5 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.activity-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.activity-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.activity-card:hover .activity-image img {
+    transform: scale(1.05);
+}
+
+.activity-content {
+    padding: 1.5rem;
+}
+
+.info-practical {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.info-practical:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.sponsor-benefit {
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .schedule-item {
+        flex-direction: column;
+    }
+    
+    .schedule-time {
+        margin-right: 0;
+        margin-bottom: 1rem;
+        align-self: flex-start;
+    }
+}
+</style>
+{% endblock %}
+
+

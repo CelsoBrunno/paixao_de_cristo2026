@@ -1,0 +1,637 @@
+{% extends "base.html" %}
+
+{% block title %}Contato - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Entre em contato com a equipe do projeto Paixão de Cristo de Maracanaú. Informações sobre patrocínio, participação e dúvidas gerais.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero-title">Entre em Contato</h1>
+                <p class="hero-subtitle">Estamos aqui para ajudar</p>
+                <p class="lead">
+                    Entre em contato conosco para tirar dúvidas, solicitar informações 
+                    sobre patrocínio, participar do evento ou qualquer outra questão 
+                    relacionada ao projeto.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Informações de Contato -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-user fa-2x text-primary"></i>
+                    </div>
+                    <h5>Diretor Geral</h5>
+                    <p class="mb-2">Bruno Paixão de Cristo</p>
+                    <p class="text-muted">Responsável pelo projeto e direção geral do evento</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone fa-2x text-primary"></i>
+                    </div>
+                    <h5>Telefone</h5>
+                    <p class="mb-2">
+                        <a href="tel:+5585999999999" class="text-decoration-none">
+                            (85) 99999-9999
+                        </a>
+                    </p>
+                    <p class="text-muted">Segunda a sexta, das 8h às 18h</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope fa-2x text-primary"></i>
+                    </div>
+                    <h5>E-mail</h5>
+                    <p class="mb-2">
+                        <a href="mailto:contato@paixaodecristomaracanau.com.br" class="text-decoration-none">
+                            contato@paixaodecristomaracanau.com.br
+                        </a>
+                    </p>
+                    <p class="text-muted">Resposta em até 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Formulário de Contato -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="contact-form-container">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title">Envie sua Mensagem</h2>
+                        <p class="section-subtitle">
+                            Preencha o formulário abaixo e entraremos em contato 
+                            em breve para esclarecer suas dúvidas.
+                        </p>
+                    </div>
+                    
+                    <form id="contactForm" method="POST" novalidate>
+                        <div class="row">
+                            <div class="col-lg-6 mb-3">
+                                <label for="nome" class="form-label">Nome Completo *</label>
+                                <input type="text" class="form-control" id="nome" name="nome" required 
+                                       placeholder="Seu nome completo">
+                                <div class="invalid-feedback">
+                                    Por favor, insira seu nome completo.
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6 mb-3">
+                                <label for="email" class="form-label">E-mail *</label>
+                                <input type="email" class="form-control" id="email" name="email" required 
+                                       placeholder="seu@email.com">
+                                <div class="invalid-feedback">
+                                    Por favor, insira um e-mail válido.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-6 mb-3">
+                                <label for="telefone" class="form-label">Telefone</label>
+                                <input type="tel" class="form-control" id="telefone" name="telefone" 
+                                       placeholder="(85) 99999-9999">
+                            </div>
+                            
+                            <div class="col-lg-6 mb-3">
+                                <label for="assunto" class="form-label">Assunto *</label>
+                                <select class="form-select" id="assunto" name="assunto" required>
+                                    <option value="">Selecione um assunto</option>
+                                    <option value="patrocinio">Patrocínio</option>
+                                    <option value="participacao">Participação no Evento</option>
+                                    <option value="formacao">Cursos de Formação</option>
+                                    <option value="feira">Feira Livre</option>
+                                    <option value="imprensa">Imprensa e Mídia</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Por favor, selecione um assunto.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="empresa" class="form-label">Empresa/Instituição</label>
+                            <input type="text" class="form-control" id="empresa" name="empresa" 
+                                   placeholder="Nome da sua empresa ou instituição">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem *</label>
+                            <textarea class="form-control" id="mensagem" name="mensagem" rows="5" required 
+                                      placeholder="Descreva sua mensagem, dúvida ou solicitação..."></textarea>
+                            <div class="invalid-feedback">
+                                Por favor, descreva sua mensagem.
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="aceite" name="aceite" required>
+                                <label class="form-check-label" for="aceite">
+                                    Concordo com o tratamento dos meus dados pessoais conforme a 
+                                    <a href="#" class="text-primary">Política de Privacidade</a> *
+                                </label>
+                                <div class="invalid-feedback">
+                                    É necessário aceitar a política de privacidade.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane me-2"></i>Enviar Mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                    <p class="section-subtitle">
+                        Confira as respostas para as perguntas mais comuns sobre o projeto.
+                    </p>
+                </div>
+                
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                                    data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                                Como posso patrocinar o projeto?
+                            </button>
+                        </h2>
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" 
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Para patrocinar o projeto, entre em contato conosco através do formulário acima 
+                                ou pelos nossos canais de comunicação. Apresentaremos as modalidades de patrocínio 
+                                disponíveis e elaboraremos uma proposta personalizada para sua empresa.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                    data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                Quais são os benefícios fiscais do patrocínio?
+                            </button>
+                        </h2>
+                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" 
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                O projeto é aprovado na Lei de Incentivo à Cultura (PRONAC 255599), permitindo 
+                                dedução integral do valor patrocinado no Imposto de Renda da Pessoa Jurídica (IRPJ). 
+                                Além disso, sua empresa ganha visibilidade de marca e contribui para o desenvolvimento cultural.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                    data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                Como posso participar como artista ou expositor?
+                            </button>
+                        </h2>
+                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" 
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Para participar como artista no Festival de Música ou como expositor na Feira Livre, 
+                                entre em contato conosco informando seu interesse. Avaliaremos seu material e 
+                                entraremos em contato para confirmar a participação.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                    data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                O evento é realmente gratuito?
+                            </button>
+                        </h2>
+                        <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="faq4" 
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Sim, o evento é 100% gratuito para o público. Todas as atividades, incluindo o 
+                                espetáculo cênico, festival de música, cursos de formação e feira livre são 
+                                totalmente gratuitas, promovendo o acesso democrático à cultura.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                    data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                                Quando e onde acontece o evento?
+                            </button>
+                        </h2>
+                        <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="faq5" 
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                O evento acontece nos dias 2 e 3 de abril de 2026, em Maracanaú-CE. 
+                                O local específico será divulgado em breve. O evento tem início às 18h 
+                                e termina às 22h, com programação completa durante os dois dias.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Informações Adicionais -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-clock fa-2x text-primary"></i>
+                    </div>
+                    <h5>Horário de Funcionamento</h5>
+                    <p class="mb-0">
+                        <strong>Segunda a Sexta:</strong><br>
+                        8h às 18h<br>
+                        <strong>Sábados:</strong><br>
+                        8h às 12h<br>
+                        <strong>Domingos:</strong><br>
+                        Fechado
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt fa-2x text-primary"></i>
+                    </div>
+                    <h5>Localização</h5>
+                    <p class="mb-0">
+                        <strong>Maracanaú - Ceará</strong><br>
+                        Região Metropolitana de Fortaleza<br>
+                        Endereço completo será fornecido<br>
+                        mediante contato
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-users fa-2x text-primary"></i>
+                    </div>
+                    <h5>Equipe Responsável</h5>
+                    <p class="mb-0">
+                        <strong>Direção Geral:</strong><br>
+                        Bruno Paixão de Cristo<br>
+                        <strong>Produção:</strong><br>
+                        Equipe especializada em eventos culturais
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Redes Sociais -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Siga-nos nas Redes Sociais</h2>
+                <p class="section-subtitle">
+                    Acompanhe todas as novidades, fotos e atualizações do projeto 
+                    através das nossas redes sociais.
+                </p>
+                
+                <div class="social-links mt-4">
+                    <a href="#" class="social-link facebook" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="social-link instagram" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-link youtube" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="#" class="social-link twitter" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.contact-info-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    height: 100%;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.contact-icon {
+    background: var(--light-color);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem auto;
+}
+
+.contact-form-container {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-lg);
+}
+
+.form-control, .form-select {
+    border: 2px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 0.75rem 1rem;
+    transition: var(--transition);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(139, 0, 0, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.accordion-button {
+    background: var(--light-color);
+    border: none;
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(139, 0, 0, 0.25);
+}
+
+.accordion-item {
+    border: 1px solid #dee2e6;
+    border-radius: var(--border-radius);
+    margin-bottom: 0.5rem;
+}
+
+.info-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    height: 100%;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.info-icon {
+    background: var(--light-color);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem auto;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 500;
+    transition: var(--transition);
+    min-width: 150px;
+    justify-content: center;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+    color: var(--white);
+}
+
+.social-link.facebook {
+    background: #1877f2;
+}
+
+.social-link.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.social-link.youtube {
+    background: #ff0000;
+}
+
+.social-link.twitter {
+    background: #1da1f2;
+}
+
+@media (max-width: 768px) {
+    .contact-form-container {
+        padding: 2rem 1.5rem;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .social-link {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Máscara para telefone
+    const telefoneInput = document.getElementById('telefone');
+    if (telefoneInput) {
+        telefoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length >= 11) {
+                value = value.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+            } else if (value.length >= 7) {
+                value = value.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+            } else if (value.length >= 3) {
+                value = value.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+            }
+            e.target.value = value;
+        });
+    }
+    
+    // Validação do formulário
+    const form = document.getElementById('contactForm');
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Limpar validações anteriores
+            clearValidation();
+            
+            let isValid = true;
+            
+            // Validar campos obrigatórios
+            const requiredFields = form.querySelectorAll('[required]');
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    showFieldError(field, 'Este campo é obrigatório');
+                    isValid = false;
+                }
+            });
+            
+            // Validar email
+            const emailField = document.getElementById('email');
+            if (emailField.value && !validateEmail(emailField.value)) {
+                showFieldError(emailField, 'Por favor, insira um e-mail válido');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Simular envio do formulário
+                showSuccessMessage('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+                form.reset();
+            } else {
+                showErrorMessage('Por favor, corrija os erros no formulário');
+            }
+        });
+    }
+    
+    function validateEmail(email) {
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        return emailRegex.test(email);
+    }
+    
+    function showFieldError(field, message) {
+        field.classList.add('is-invalid');
+        
+        let errorDiv = field.parentNode.querySelector('.invalid-feedback');
+        if (!errorDiv) {
+            errorDiv = document.createElement('div');
+            errorDiv.className = 'invalid-feedback';
+            field.parentNode.appendChild(errorDiv);
+        }
+        errorDiv.textContent = message;
+    }
+    
+    function clearValidation() {
+        const errorFields = form.querySelectorAll('.is-invalid');
+        errorFields.forEach(field => {
+            field.classList.remove('is-invalid');
+        });
+    }
+    
+    function showSuccessMessage(message) {
+        showFlashMessage(message, 'success');
+    }
+    
+    function showErrorMessage(message) {
+        showFlashMessage(message, 'error');
+    }
+    
+    function showFlashMessage(message, type) {
+        const alertClass = type === 'success' ? 'alert-success' : 'alert-danger';
+        const alertDiv = document.createElement('div');
+        alertDiv.className = `alert ${alertClass} alert-dismissible fade show`;
+        alertDiv.setAttribute('role', 'alert');
+        alertDiv.innerHTML = `
+            ${message}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+        `;
+        
+        // Adicionar ao início do formulário
+        const formContainer = document.querySelector('.contact-form-container');
+        formContainer.insertBefore(alertDiv, formContainer.firstChild);
+        
+        // Auto-remover após 5 segundos
+        setTimeout(() => {
+            if (alertDiv.parentNode) {
+                alertDiv.remove();
+            }
+        }, 5000);
+    }
+});
+</script>
+{% endblock %}
+
+

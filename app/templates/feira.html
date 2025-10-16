@@ -1,0 +1,702 @@
+{% extends "base.html" %}
+
+{% block title %}Feira Livre - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Feira livre durante o evento Paixão de Cristo de Maracanaú: espaço para produtores locais, artesãos e empreendedores exporem seus trabalhos e produtos.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-content">
+                <h1 class="hero-title">Feira Livre</h1>
+                <p class="hero-subtitle">Economia criativa em ação</p>
+                <p class="lead">
+                    Espaço dedicado aos produtores locais, artesãos e empreendedores 
+                    para exporem seus trabalhos e produtos durante o evento.
+                </p>
+                <a href="{{ url_for('main.evento_2026') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-calendar-alt me-2"></i>Ver Programação
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/feira-hero.jpg') }}" 
+                     alt="Feira livre com produtores e artesãos locais" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sobre a Feira -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Sobre a Feira Livre</h2>
+                <p class="section-subtitle">
+                    A Feira Livre é um espaço de economia criativa que valoriza 
+                    os produtores locais e promove o empreendedorismo na região.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-store fa-3x text-primary mb-3"></i>
+                    <h4>Produtores Locais</h4>
+                    <p>
+                        Espaço exclusivo para produtores e empreendedores de Maracanaú 
+                        e região metropolitana exporem seus produtos.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-palette fa-3x text-primary mb-3"></i>
+                    <h4>Artesanato Regional</h4>
+                    <p>
+                        Destaque para o artesanato tradicional e contemporâneo, 
+                        valorizando a cultura e identidade regional.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                    <h4>Economia Solidária</h4>
+                    <p>
+                        Promoção da economia solidária e comércio justo, 
+                        fortalecendo os laços comunitários e econômicos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Categorias de Produtos -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Categorias de Produtos</h2>
+                <p class="section-subtitle">
+                    A feira oferece uma grande variedade de produtos locais, 
+                    desde artesanato até alimentos típicos da região.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-artesanato.jpg') }}" 
+                             alt="Artesanato regional" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Artesanato</h5>
+                        <p class="text-muted">
+                            Peças únicas criadas por artesãos locais, incluindo cerâmica, 
+                            madeira, tecelagem e outros materiais tradicionais.
+                        </p>
+                        <ul class="category-items">
+                            <li>Cerâmica artesanal</li>
+                            <li>Bordados e rendas</li>
+                            <li>Esculturas em madeira</li>
+                            <li>Bijuterias artesanais</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-alimentos.jpg') }}" 
+                             alt="Alimentos regionais" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Alimentos Regionais</h5>
+                        <p class="text-muted">
+                            Produtos alimentícios típicos do Ceará, produzidos 
+                            de forma artesanal e com ingredientes locais.
+                        </p>
+                        <ul class="category-items">
+                            <li>Doces tradicionais</li>
+                            <li>Castanhas e frutas secas</li>
+                            <li>Temperos regionais</li>
+                            <li>Mel e derivados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-vestuario.jpg') }}" 
+                             alt="Vestuário e acessórios" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Vestuário e Acessórios</h5>
+                        <p class="text-muted">
+                            Roupas e acessórios produzidos localmente, 
+                            valorizando a moda regional e sustentável.
+                        </p>
+                        <ul class="category-items">
+                            <li>Roupas artesanais</li>
+                            <li>Calçados regionais</li>
+                            <li>Bolsas e carteiras</li>
+                            <li>Acessórios de couro</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-casa.jpg') }}" 
+                             alt="Decoração para casa" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Decoração</h5>
+                        <p class="text-muted">
+                            Itens decorativos únicos para casa, criados com 
+                            materiais locais e técnicas tradicionais.
+                        </p>
+                        <ul class="category-items">
+                            <li>Quadros e pinturas</li>
+                            <li>Vasos e jardineiras</li>
+                            <li>Objetos de decoração</li>
+                            <li>Arranjos florais</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-cultura.jpg') }}" 
+                             alt="Produtos culturais" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Produtos Culturais</h5>
+                        <p class="text-muted">
+                            Livros, CDs, DVDs e outros produtos culturais 
+                            de artistas e autores locais.
+                        </p>
+                        <ul class="category-items">
+                            <li>Livros de autores locais</li>
+                            <li>CDs de música regional</li>
+                            <li>Filmes e documentários</li>
+                            <li>Revistas culturais</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="{{ url_for('static', filename='images/categoria-saude.jpg') }}" 
+                             alt="Produtos de saúde e bem-estar" 
+                             class="img-fluid">
+                    </div>
+                    <div class="category-content">
+                        <h5>Saúde e Bem-estar</h5>
+                        <p class="text-muted">
+                            Produtos naturais para saúde e bem-estar, 
+                            incluindo fitoterápicos e cosméticos naturais.
+                        </p>
+                        <ul class="category-items">
+                            <li>Chás medicinais</li>
+                            <li>Cosméticos naturais</li>
+                            <li>Óleos essenciais</li>
+                            <li>Produtos fitoterápicos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Expositores Destacados -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Expositores Destacados</h2>
+                <p class="section-subtitle">
+                    Conheça alguns dos produtores locais que participam da feira 
+                    e seus produtos únicos.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="exhibitor-card">
+                    <div class="exhibitor-image">
+                        <img src="{{ url_for('static', filename='images/expositor-1.jpg') }}" 
+                             alt="Artesã local" 
+                             class="img-fluid">
+                    </div>
+                    <div class="exhibitor-content">
+                        <h5>Maria das Graças</h5>
+                        <p class="text-primary">Artesã - Bordados e Rendas</p>
+                        <p class="text-muted">
+                            Especializada em bordados tradicionais e rendas de bilro, 
+                            com mais de 20 anos de experiência.
+                        </p>
+                        <div class="exhibitor-products">
+                            <span class="badge bg-primary">Bordados</span>
+                            <span class="badge bg-primary">Rendas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="exhibitor-card">
+                    <div class="exhibitor-image">
+                        <img src="{{ url_for('static', filename='images/expositor-2.jpg') }}" 
+                             alt="Ceramista local" 
+                             class="img-fluid">
+                    </div>
+                    <div class="exhibitor-content">
+                        <h5>José Silva</h5>
+                        <p class="text-primary">Ceramista</p>
+                        <p class="text-muted">
+                            Criador de peças únicas em cerâmica, inspiradas na 
+                            cultura nordestina e na tradição familiar.
+                        </p>
+                        <div class="exhibitor-products">
+                            <span class="badge bg-primary">Cerâmica</span>
+                            <span class="badge bg-primary">Esculturas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="exhibitor-card">
+                    <div class="exhibitor-image">
+                        <img src="{{ url_for('static', filename='images/expositor-3.jpg') }}" 
+                             alt="Produtor de alimentos" 
+                             class="img-fluid">
+                    </div>
+                    <div class="exhibitor-content">
+                        <h5>Ana Costa</h5>
+                        <p class="text-primary">Produtora de Doces</p>
+                        <p class="text-muted">
+                            Especialista em doces tradicionais cearenses, 
+                            usando receitas familiares e ingredientes locais.
+                        </p>
+                        <div class="exhibitor-products">
+                            <span class="badge bg-primary">Doces</span>
+                            <span class="badge bg-primary">Tradicionais</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Como Participar como Expositor -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Como Participar</h2>
+                <p class="mb-4">
+                    Se você é um produtor local e gostaria de participar da feira, 
+                    veja como se inscrever e os requisitos necessários.
+                </p>
+                
+                <div class="participation-steps">
+                    <div class="step-item mb-4">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h5 class="h6">Entre em Contato</h5>
+                            <p class="text-muted mb-0">
+                                Entre em contato conosco através dos canais oficiais 
+                                para manifestar interesse em participar.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h5 class="h6">Envie Documentação</h5>
+                            <p class="text-muted mb-0">
+                                Envie fotos dos produtos e documentação necessária 
+                                para avaliação da equipe organizadora.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h5 class="h6">Confirmação</h5>
+                            <p class="text-muted mb-0">
+                                Após aprovação, você receberá as informações sobre 
+                                localização e horários da feira.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h5 class="h6">Montagem</h5>
+                            <p class="text-muted mb-0">
+                                No dia do evento, monte sua barraca no local 
+                                designado e comece a expor seus produtos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="participation-info">
+                    <h4 class="text-primary mb-4">Requisitos para Participação</h4>
+                    
+                    <ul class="requirements-list">
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Ser produtor ou empreendedor local
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Ter produtos próprios para comercialização
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Apresentar documentação de identificação
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Seguir normas de higiene e segurança
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Respeitar o horário de funcionamento
+                        </li>
+                    </ul>
+                    
+                    <div class="contact-info mt-4">
+                        <h5 class="text-primary">Informações Importantes</h5>
+                        <div class="info-item mb-2">
+                            <i class="fas fa-calendar-alt me-2"></i>
+                            <span>Participação gratuita</span>
+                        </div>
+                        <div class="info-item mb-2">
+                            <i class="fas fa-tent me-2"></i>
+                            <span>Estrutura básica fornecida</span>
+                        </div>
+                        <div class="info-item mb-2">
+                            <i class="fas fa-shield-alt me-2"></i>
+                            <span>Segurança garantida</span>
+                        </div>
+                        <div class="info-item mb-2">
+                            <i class="fas fa-users me-2"></i>
+                            <span>Público de 30.000 pessoas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Impacto Econômico -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Impacto Econômico</h2>
+                <p class="section-subtitle">
+                    A Feira Livre gera impactos positivos na economia local, 
+                    promovendo o desenvolvimento sustentável da região.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-chart-line fa-3x text-primary mb-3"></i>
+                    <h5>Geração de Renda</h5>
+                    <p>
+                        Os expositores têm oportunidade de gerar renda durante 
+                        o evento, movimentando a economia local.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                    <h5>Networking</h5>
+                    <p>
+                        Oportunidade de estabelecer contatos comerciais e 
+                        parcerias para futuras oportunidades.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-star fa-3x text-primary mb-3"></i>
+                    <h5>Visibilidade</h5>
+                    <p>
+                        Produtores ganham visibilidade para um público amplo, 
+                        potencializando futuras vendas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Participe da Feira</h2>
+                <p class="lead mb-4">
+                    Se você é um produtor local, não perca esta oportunidade única 
+                    de expor seus produtos para milhares de pessoas e contribuir 
+                    para a economia criativa de Maracanaú.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-light btn-lg w-100">
+                            <i class="fas fa-envelope me-2"></i>Inscreva-se
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-calendar-alt me-2"></i>Ver Programação
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.patrocinador') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-handshake me-2"></i>Apoie a Feira
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.feature-box {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.category-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+    height: 100%;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.category-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.category-card:hover .category-image img {
+    transform: scale(1.05);
+}
+
+.category-content {
+    padding: 1.5rem;
+}
+
+.category-items {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.category-items li {
+    padding: 0.25rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.9rem;
+}
+
+.category-items li:before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.exhibitor-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.exhibitor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.exhibitor-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.exhibitor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.exhibitor-content {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.exhibitor-products {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.participation-steps {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.step-number {
+    background: var(--primary-color);
+    color: var(--white);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.participation-info {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.requirements-list {
+    list-style: none;
+    padding: 0;
+}
+
+.requirements-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.requirements-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-info {
+    background: var(--light-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+}
+
+.impact-card {
+    background: var(--white);
+    padding: 2rem 1rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.impact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+</style>
+{% endblock %}
+
+

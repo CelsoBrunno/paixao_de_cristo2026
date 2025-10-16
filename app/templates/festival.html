@@ -1,0 +1,570 @@
+{% extends "base.html" %}
+
+{% block title %}Festival de Música - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Festival de música durante o evento Paixão de Cristo de Maracanaú: palco para artistas locais, música regional e talentos independentes da comunidade.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-content">
+                <h1 class="hero-title">Festival de Música</h1>
+                <p class="hero-subtitle">Palco para talentos locais</p>
+                <p class="lead">
+                    Um espaço dedicado aos artistas musicais da região, promovendo 
+                    a música local, regional e independente durante o evento.
+                </p>
+                <a href="{{ url_for('main.evento_2026') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-calendar-alt me-2"></i>Ver Programação
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/festival-hero.jpg') }}" 
+                     alt="Festival de música com artistas locais" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sobre o Festival -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Sobre o Festival</h2>
+                <p class="section-subtitle">
+                    O Festival de Música é uma das atividades mais importantes do evento, 
+                    oferecendo visibilidade e espaço para artistas locais se apresentarem 
+                    para um público diversificado.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-music fa-3x text-primary mb-3"></i>
+                    <h4>Música Regional</h4>
+                    <p>
+                        Destaque para a música cearense e nordestina, valorizando 
+                        os ritmos tradicionais e contemporâneos da região.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-microphone fa-3x text-primary mb-3"></i>
+                    <h4>Palco Profissional</h4>
+                    <p>
+                        Estrutura completa de som e iluminação, proporcionando 
+                        qualidade técnica para as apresentações dos artistas.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="feature-box">
+                    <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                    <h4>Artistas Locais</h4>
+                    <p>
+                        Oportunidade para músicos independentes e grupos locais 
+                        se apresentarem para um público de milhares de pessoas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gêneros Musicais -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Gêneros Musicais</h2>
+                <p class="section-subtitle">
+                    O festival abraça a diversidade musical, apresentando 
+                    diferentes estilos e ritmos para agradar a todos os públicos.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="genre-card">
+                    <i class="fas fa-guitar fa-3x text-primary mb-3"></i>
+                    <h5>MPB</h5>
+                    <p class="text-muted">Música Popular Brasileira com artistas locais</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="genre-card">
+                    <i class="fas fa-drum fa-3x text-primary mb-3"></i>
+                    <h5>Forró</h5>
+                    <p class="text-muted">Ritmo tradicional nordestino</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="genre-card">
+                    <i class="fas fa-piano fa-3x text-primary mb-3"></i>
+                    <h5>Gospel</h5>
+                    <p class="text-muted">Música cristã e espiritual</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="genre-card">
+                    <i class="fas fa-microphone-alt fa-3x text-primary mb-3"></i>
+                    <h5>Pop/Rock</h5>
+                    <p class="text-muted">Música contemporânea e independente</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Artistas Confirmados -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Artistas Confirmados</h2>
+                <p class="section-subtitle">
+                    Conheça alguns dos talentos que se apresentarão no Festival de Música 2026.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-1.jpg') }}" 
+                             alt="Artista local do festival de música" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>Grupo Regional "Forró do Ceará"</h5>
+                        <p class="text-muted">Tradicional grupo de forró com mais de 10 anos de carreira</p>
+                        <span class="badge bg-primary">Forró</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-2.jpg') }}" 
+                             alt="Cantor gospel local" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>Maria Santos - Cantora Gospel</h5>
+                        <p class="text-muted">Jovem talento da música cristã local</p>
+                        <span class="badge bg-primary">Gospel</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-3.jpg') }}" 
+                             alt="Banda de MPB local" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>Banda "Vozes de Maracanaú"</h5>
+                        <p class="text-muted">Coletivo musical independente da cidade</p>
+                        <span class="badge bg-primary">MPB</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-4.jpg') }}" 
+                             alt="Violonista clássico" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>João Silva - Violão Clássico</h5>
+                        <p class="text-muted">Instrumentalista com formação em música erudita</p>
+                        <span class="badge bg-primary">Clássico</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-5.jpg') }}" 
+                             alt="Cantora de MPB" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>Ana Costa - Cantora</h5>
+                        <p class="text-muted">Intérprete de MPB com repertório autoral</p>
+                        <span class="badge bg-primary">MPB</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <img src="{{ url_for('static', filename='images/artista-6.jpg') }}" 
+                             alt="Grupo de música regional" 
+                             class="img-fluid">
+                    </div>
+                    <div class="artist-content">
+                        <h5>Grupo "Raízes do Nordeste"</h5>
+                        <p class="text-muted">Música regional com instrumentos tradicionais</p>
+                        <span class="badge bg-primary">Regional</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-4">
+            <div class="col-lg-8 mx-auto text-center">
+                <p class="text-muted">
+                    <i class="fas fa-info-circle me-2"></i>
+                    A programação completa será divulgada em breve. 
+                    Mais artistas locais serão confirmados.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Como Participar -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Como Participar</h2>
+                <p class="mb-4">
+                    Se você é um artista local e gostaria de se apresentar no Festival de Música, 
+                    temos algumas informações importantes para você.
+                </p>
+                
+                <div class="participation-steps">
+                    <div class="step-item mb-4">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h5 class="h6">Inscrição</h5>
+                            <p class="text-muted mb-0">
+                                Entre em contato conosco através dos canais oficiais 
+                                para manifestar interesse em participar.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h5 class="h6">Seleção</h5>
+                            <p class="text-muted mb-0">
+                                Nossa equipe avaliará o material enviado e 
+                                selecionará os artistas para o festival.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h5 class="h6">Confirmação</h5>
+                            <p class="text-muted mb-0">
+                                Artistas selecionados serão contactados para 
+                                confirmação e definição de horários.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item mb-4">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h5 class="h6">Apresentação</h5>
+                            <p class="text-muted mb-0">
+                                No dia do evento, os artistas se apresentam 
+                                no palco oficial do festival.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="participation-info">
+                    <h4 class="text-primary mb-4">Requisitos para Participação</h4>
+                    
+                    <ul class="requirements-list">
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Ser artista local ou da região metropolitana
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Ter material musical próprio ou de domínio público
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Disponibilidade para ensaios técnicos
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Respeitar o horário estabelecido
+                        </li>
+                        <li>
+                            <i class="fas fa-check text-success me-2"></i>
+                            Apresentar conteúdo adequado ao público familiar
+                        </li>
+                    </ul>
+                    
+                    <div class="contact-info mt-4">
+                        <h5 class="text-primary">Entre em Contato</h5>
+                        <p class="mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            festival@paixaodecristomaracanau.com.br
+                        </p>
+                        <p class="mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            (85) 99999-9999
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Impacto Cultural -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Impacto Cultural</h2>
+                <p class="section-subtitle">
+                    O Festival de Música promove o desenvolvimento cultural local 
+                    e oferece oportunidades únicas para artistas da região.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-microphone fa-3x text-primary mb-3"></i>
+                    <h5>Visibilidade</h5>
+                    <p>
+                        Artistas locais ganham visibilidade para um público 
+                        de milhares de pessoas durante o evento.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                    <h5>Networking</h5>
+                    <p>
+                        Oportunidade de networking com outros artistas, 
+                        produtores e profissionais da música.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="impact-card text-center">
+                    <i class="fas fa-star fa-3x text-primary mb-3"></i>
+                    <h5>Desenvolvimento</h5>
+                    <p>
+                        Contribui para o desenvolvimento da cena musical 
+                        local e regional.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Participe do Festival</h2>
+                <p class="lead mb-4">
+                    Se você é um artista local, não perca esta oportunidade única 
+                    de se apresentar para milhares de pessoas e contribuir para 
+                    a cultura de Maracanaú.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-light btn-lg w-100">
+                            <i class="fas fa-envelope me-2"></i>Entre em Contato
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-calendar-alt me-2"></i>Ver Programação
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.patrocinador') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-handshake me-2"></i>Apoie o Festival
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.feature-box {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.genre-card {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.genre-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.artist-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.artist-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.artist-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.artist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.artist-card:hover .artist-image img {
+    transform: scale(1.05);
+}
+
+.artist-content {
+    padding: 1.5rem;
+}
+
+.participation-steps {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.step-number {
+    background: var(--primary-color);
+    color: var(--white);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.participation-info {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.requirements-list {
+    list-style: none;
+    padding: 0;
+}
+
+.requirements-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.requirements-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-info {
+    background: var(--light-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+}
+
+.impact-card {
+    background: var(--white);
+    padding: 2rem 1rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.impact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+</style>
+{% endblock %}

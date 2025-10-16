@@ -1,0 +1,798 @@
+{% extends "base.html" %}
+
+{% block title %}Seja um Patrocinador - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Patrocine o maior evento cultural de Maracanaú através da Lei de Incentivo à Cultura. Benefícios fiscais, visibilidade de marca e responsabilidade social. PRONAC 255599.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-content">
+                <h1 class="hero-title">Seja um Patrocinador</h1>
+                <p class="hero-subtitle">Patrocine o Maior Evento Cultural de Maracanaú</p>
+                <p class="lead">
+                    Apoie este projeto cultural único através da Lei de Incentivo à Cultura 
+                    e tenha benefícios fiscais, visibilidade de marca e responsabilidade social.
+                </p>
+                <a href="{{ url_for('main.contato') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-handshake me-2"></i>Entre em Contato
+                </a>
+            </div>
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/patrocinio-hero.jpg') }}" 
+                     alt="Patrocínio do evento Paixão de Cristo de Maracanaú" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefícios do Patrocínio -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Benefícios do Patrocínio</h2>
+                <p class="section-subtitle">
+                    Ao patrocinar o projeto, sua empresa obtém diversos benefícios 
+                    fiscais, de marketing e de responsabilidade social.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="benefit-card text-center">
+                    <i class="fas fa-percentage fa-3x text-primary mb-3"></i>
+                    <h4>Benefícios Fiscais</h4>
+                    <p>
+                        Dedução integral no Imposto de Renda da Pessoa Jurídica (IRPJ), 
+                        permitindo que sua empresa invista em cultura com redução de impostos.
+                    </p>
+                    <ul class="benefit-list">
+                        <li>Dedução de 100% no IRPJ</li>
+                        <li>Investimento em cultura</li>
+                        <li>Redução de impostos</li>
+                        <li>Retorno financeiro garantido</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="benefit-card text-center">
+                    <i class="fas fa-bullhorn fa-3x text-primary mb-3"></i>
+                    <h4>Marketing de Marca</h4>
+                    <p>
+                        Visibilidade em todas as estruturas do evento, materiais de divulgação 
+                        e cobertura midiática, alcançando milhares de pessoas.
+                    </p>
+                    <ul class="benefit-list">
+                        <li>Logomarca em todas as estruturas</li>
+                        <li>Materiais de divulgação</li>
+                        <li>Cobertura midiática</li>
+                        <li>Público de 30.000 pessoas</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="benefit-card text-center">
+                    <i class="fas fa-heart fa-3x text-primary mb-3"></i>
+                    <h4>Responsabilidade Social</h4>
+                    <p>
+                        Contribua para o desenvolvimento cultural da região, 
+                        fortalecendo a identidade local e promovendo inclusão social.
+                    </p>
+                    <ul class="benefit-list">
+                        <li>Desenvolvimento cultural</li>
+                        <li>Inclusão social</li>
+                        <li>Fortalecimento da identidade local</li>
+                        <li>Impacto social positivo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Informações do Projeto -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Informações do Projeto</h2>
+                <p class="section-subtitle">
+                    Dados oficiais do projeto aprovado na Lei de Incentivo à Cultura.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-6 mb-4">
+                <div class="project-info-card">
+                    <h4 class="text-primary mb-3">
+                        <i class="fas fa-certificate me-2"></i>Dados Oficiais
+                    </h4>
+                    <div class="info-item">
+                        <strong>Nome do Projeto:</strong>
+                        <span>Paixão de Cristo de Maracanaú</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>PRONAC:</strong>
+                        <span>255599</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Valor Total:</strong>
+                        <span>R$ 499.554,00</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Status:</strong>
+                        <span class="badge bg-success">Aprovado</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Período:</strong>
+                        <span>2 e 3 de abril de 2026</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="project-info-card">
+                    <h4 class="text-primary mb-3">
+                        <i class="fas fa-chart-bar me-2"></i>Impacto do Projeto
+                    </h4>
+                    <div class="impact-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">30.000</span>
+                            <span class="stat-label">Público Esperado</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">46</span>
+                            <span class="stat-label">Anos de Tradição</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Atividades Principais</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Evento Gratuito</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Oportunidades de Ativação -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Oportunidades de Ativação</h2>
+                <p class="section-subtitle">
+                    Diversas oportunidades para ativar sua marca e maximizar 
+                    o retorno do investimento em patrocínio.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-palco.jpg') }}" 
+                             alt="Ativação de marca no palco principal" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Palco Principal</h5>
+                        <p class="text-muted">
+                            Logomarca em destaque no palco principal do espetáculo, 
+                            com visibilidade garantida para todo o público.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Alta Visibilidade</span>
+                            <span class="badge bg-secondary">Público de 30.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-feira.jpg') }}" 
+                             alt="Ativação de marca na feira livre" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Feira Livre</h5>
+                        <p class="text-muted">
+                            Espaço dedicado na feira livre para demonstração de produtos 
+                            ou serviços, com interação direta com o público.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Interação Direta</span>
+                            <span class="badge bg-secondary">Demonstração</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-materiais.jpg') }}" 
+                             alt="Ativação de marca em materiais de divulgação" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Materiais de Divulgação</h5>
+                        <p class="text-muted">
+                            Logomarca em todos os materiais de divulgação, incluindo 
+                            banners, folders, cartazes e materiais digitais.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Ampla Divulgação</span>
+                            <span class="badge bg-secondary">Materiais Impressos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-midia.jpg') }}" 
+                             alt="Ativação de marca na cobertura midiática" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Cobertura Midiática</h5>
+                        <p class="text-muted">
+                            Menção da marca em todas as coberturas midiáticas do evento, 
+                            incluindo TV, rádio, jornais e portais online.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Mídia Espontânea</span>
+                            <span class="badge bg-secondary">Amplificação</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-digital.jpg') }}" 
+                             alt="Ativação de marca no ambiente digital" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Ambiente Digital</h5>
+                        <p class="text-muted">
+                            Presença da marca no site oficial, redes sociais e 
+                            materiais digitais do projeto.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Digital</span>
+                            <span class="badge bg-secondary">Redes Sociais</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="activation-card">
+                    <div class="activation-image">
+                        <img src="{{ url_for('static', filename='images/ativacao-exclusiva.jpg') }}" 
+                             alt="Ativação de marca exclusiva" 
+                             class="img-fluid">
+                    </div>
+                    <div class="activation-content">
+                        <h5>Ativação Exclusiva</h5>
+                        <p class="text-muted">
+                            Oportunidades de ativação exclusiva, como naming rights 
+                            de áreas específicas do evento.
+                        </p>
+                        <div class="activation-features">
+                            <span class="badge bg-primary">Exclusividade</span>
+                            <span class="badge bg-secondary">Naming Rights</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modalidades de Patrocínio -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Modalidades de Patrocínio</h2>
+                <p class="section-subtitle">
+                    Escolha a modalidade de patrocínio que melhor se adequa 
+                    ao perfil e orçamento de sua empresa.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="sponsorship-card">
+                    <div class="card-header">
+                        <h4>Patrocínio Bronze</h4>
+                        <div class="price">Até R$ 50.000</div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="sponsorship-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Logomarca em materiais impressos</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Menção em redes sociais</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Logomarca no site oficial</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Benefício fiscal integral</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Certificado de patrocínio</li>
+                        </ul>
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-outline-primary w-100">
+                            Solicitar Informações
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="sponsorship-card featured">
+                    <div class="card-header">
+                        <h4>Patrocínio Prata</h4>
+                        <div class="price">R$ 50.000 - R$ 150.000</div>
+                        <span class="badge bg-warning">Mais Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <ul class="sponsorship-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Todos os benefícios do Bronze</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Logomarca em banners do evento</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Menção na cobertura midiática</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Espaço na feira livre</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Convites VIP para o evento</li>
+                        </ul>
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-primary w-100">
+                            Solicitar Informações
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="sponsorship-card">
+                    <div class="card-header">
+                        <h4>Patrocínio Ouro</h4>
+                        <div class="price">R$ 150.000 - R$ 300.000</div>
+                    </div>
+                    <div class="card-body">
+                        <ul class="sponsorship-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Todos os benefícios do Prata</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Logomarca no palco principal</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Ativação exclusiva</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Interação com o elenco</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Naming rights de área específica</li>
+                        </ul>
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-outline-primary w-100">
+                            Solicitar Informações
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Processo de Patrocínio -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Processo de Patrocínio</h2>
+                <p class="section-subtitle">
+                    Veja como é simples e rápido se tornar um patrocinador 
+                    do projeto Paixão de Cristo de Maracanaú.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h5>Contato Inicial</h5>
+                    <p>Entre em contato conosco para manifestar interesse em patrocinar o projeto.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h5>Apresentação</h5>
+                    <p>Apresentamos o projeto completo e as oportunidades de ativação disponíveis.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h5>Proposta</h5>
+                    <p>Elaboramos uma proposta personalizada de acordo com o perfil da sua empresa.</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h5>Contratação</h5>
+                    <p>Assinatura do contrato e início do processo de ativação da marca.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Depoimentos de Patrocinadores -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Depoimentos de Patrocinadores</h2>
+                <p class="section-subtitle">
+                    O que empresas que já patrocinaram o projeto dizem sobre a experiência.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "Patrocinar este projeto foi uma excelente oportunidade de 
+                            investir em cultura e obter retorno fiscal, além de contribuir 
+                            para o desenvolvimento da nossa região."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>Empresa Local</h6>
+                        <small class="text-muted">Patrocinador 2024</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "A visibilidade obtida superou nossas expectativas. 
+                            Além dos benefícios fiscais, nossa marca ganhou muito 
+                            reconhecimento na região."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>Empresa Regional</h6>
+                        <small class="text-muted">Patrocinador 2024</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "Um projeto sério e bem estruturado. A equipe é muito 
+                            profissional e nos ajudou em todo o processo. 
+                            Recomendo para outras empresas."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>Empresa Nacional</h6>
+                        <small class="text-muted">Patrocinador 2024</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Final -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Seja um Patrocinador</h2>
+                <p class="lead mb-4">
+                    Não perca esta oportunidade única de investir em cultura, 
+                    obter benefícios fiscais e contribuir para o desenvolvimento 
+                    cultural de Maracanaú.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-light btn-lg w-100">
+                            <i class="fas fa-envelope me-2"></i>Entre em Contato
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="tel:+5585999999999" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-phone me-2"></i>Ligue Agora
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-info-circle me-2"></i>Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.benefit-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.benefit-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    text-align: left;
+}
+
+.benefit-list li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.benefit-list li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.project-info-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    height: 100%;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.impact-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 1rem;
+    background: var(--light-color);
+    border-radius: var(--border-radius);
+}
+
+.stat-number {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.activation-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.activation-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.activation-image {
+    height: 200px;
+    overflow: hidden;
+}
+
+.activation-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.activation-card:hover .activation-image img {
+    transform: scale(1.05);
+}
+
+.activation-content {
+    padding: 1.5rem;
+}
+
+.activation-features {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.sponsorship-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.sponsorship-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.sponsorship-card.featured {
+    border: 2px solid var(--secondary-color);
+    position: relative;
+}
+
+.card-header {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 1.5rem;
+    text-align: center;
+    position: relative;
+}
+
+.card-header h4 {
+    margin: 0 0 1rem 0;
+    color: var(--white);
+}
+
+.price {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.sponsorship-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem;
+}
+
+.sponsorship-features li {
+    padding: 0.5rem 0;
+}
+
+.process-step {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.process-step:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.step-number {
+    background: var(--primary-color);
+    color: var(--white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 1rem auto;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.testimonial-content {
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-content p {
+    font-style: italic;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.testimonial-content p:before {
+    content: '"';
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 2rem;
+    color: var(--primary-color);
+    font-family: serif;
+}
+
+.testimonial-author {
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .impact-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+}
+</style>
+{% endblock %}
+
+

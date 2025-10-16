@@ -1,0 +1,700 @@
+{% extends "base.html" %}
+
+{% block title %}Na Mídia - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Cobertura midiática do projeto Paixão de Cristo de Maracanaú: notícias, reportagens e matérias sobre o maior espetáculo a céu aberto da região.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero-title">Na Mídia</h1>
+                <p class="hero-subtitle">Reconhecimento e cobertura midiática</p>
+                <p class="lead">
+                    O projeto Paixão de Cristo de Maracanaú tem recebido ampla cobertura 
+                    da mídia local e regional, destacando sua importância cultural e social.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Galeria de Mídia -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Cobertura Midiateca</h2>
+                <p class="section-subtitle">
+                    Confira algumas das principais matérias e reportagens sobre 
+                    o projeto em veículos de comunicação locais e regionais.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-1.jpg') }}" 
+                             alt="Matéria sobre o projeto na TV local" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-tv"></i>
+                                <span>Televisão</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>TV Cidade - Reportagem Especial</h5>
+                        <p class="text-muted">
+                            Matéria especial sobre a preparação do evento 2026, 
+                            entrevistando a equipe organizadora e alguns atores.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Janeiro 2025
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-2.jpg') }}" 
+                             alt="Reportagem no jornal local" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-newspaper"></i>
+                                <span>Jornal</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>Diário do Nordeste - Caderno Regional</h5>
+                        <p class="text-muted">
+                            Artigo destacando o crescimento do público e a importância 
+                            cultural do projeto para a região metropolitana.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Dezembro 2024
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-3.jpg') }}" 
+                             alt="Entrevista em rádio local" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-radio"></i>
+                                <span>Rádio</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>Rádio FM 94.1 - Programa Cultural</h5>
+                        <p class="text-muted">
+                            Entrevista com o diretor geral do projeto, abordando 
+                            os desafios e conquistas dos 46 anos de tradição.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Novembro 2024
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-4.jpg') }}" 
+                             alt="Matéria em revista cultural" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-book"></i>
+                                <span>Revista</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>Revista Nordeste Cultural</h5>
+                        <p class="text-muted">
+                            Reportagem de capa sobre projetos culturais aprovados 
+                            na Lei Rouanet, destacando o projeto de Maracanaú.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Outubro 2024
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-5.jpg') }}" 
+                             alt="Cobertura online do evento" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-globe"></i>
+                                <span>Online</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>Portal G1 Ceará</h5>
+                        <p class="text-muted">
+                            Cobertura completa do evento 2024, com galeria de fotos 
+                            e vídeos das apresentações e atividades.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Abril 2024
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="media-card">
+                    <div class="media-image">
+                        <img src="{{ url_for('static', filename='images/midia-6.jpg') }}" 
+                             alt="Entrevista em podcast cultural" 
+                             class="img-fluid">
+                        <div class="media-overlay">
+                            <div class="media-type">
+                                <i class="fas fa-podcast"></i>
+                                <span>Podcast</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="media-content">
+                        <h5>Podcast "Cultura Viva"</h5>
+                        <p class="text-muted">
+                            Episódio especial sobre teatro religioso no Nordeste, 
+                            com entrevista exclusiva sobre o projeto.
+                        </p>
+                        <div class="media-meta">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                Setembro 2024
+                            </small>
+                            <a href="#" class="btn btn-sm btn-outline-primary ms-2">
+                                <i class="fas fa-external-link-alt me-1"></i>Ver Matéria
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Logos dos Veículos -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Veículos Parceiros</h2>
+                <p class="section-subtitle">
+                    Agradecemos aos veículos de comunicação que têm dado 
+                    visibilidade ao projeto ao longo dos anos.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-tv-cidade.png') }}" 
+                         alt="Logo TV Cidade" 
+                         class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-diario-nordeste.png') }}" 
+                         alt="Logo Diário do Nordeste" 
+                         class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-radio-fm.png') }}" 
+                         alt="Logo Rádio FM 94.1" 
+                         class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-g1.png') }}" 
+                         alt="Logo G1 Ceará" 
+                         class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-revista-nordeste.png') }}" 
+                         alt="Logo Revista Nordeste Cultural" 
+                         class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="col-lg-2 col-md-4 col-6 mb-4">
+                <div class="media-logo">
+                    <img src="{{ url_for('static', filename='images/logo-podcast-cultura.png') }}" 
+                         alt="Logo Podcast Cultura Viva" 
+                         class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Estatísticas de Mídia -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Impacto na Mídia</h2>
+                <p class="section-subtitle">
+                    Números que demonstram o reconhecimento e visibilidade 
+                    alcançados pelo projeto na mídia regional.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stat-card text-center">
+                    <i class="fas fa-newspaper fa-3x text-primary mb-3"></i>
+                    <h3 class="text-primary">50+</h3>
+                    <p class="mb-0">Matérias Publicadas</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stat-card text-center">
+                    <i class="fas fa-tv fa-3x text-primary mb-3"></i>
+                    <h3 class="text-primary">25+</h3>
+                    <p class="mb-0">Reportagens em TV</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stat-card text-center">
+                    <i class="fas fa-radio fa-3x text-primary mb-3"></i>
+                    <h3 class="text-primary">30+</h3>
+                    <p class="mb-0">Entrevistas em Rádio</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stat-card text-center">
+                    <i class="fas fa-globe fa-3x text-primary mb-3"></i>
+                    <h3 class="text-primary">100K+</h3>
+                    <p class="mb-0">Visualizações Online</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Próximas Coberturas -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Próximas Coberturas</h2>
+                <p class="section-subtitle">
+                    Confira as próximas coberturas midiáticas programadas 
+                    para o evento 2026.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-6 mb-4">
+                <div class="coverage-schedule">
+                    <div class="schedule-header">
+                        <h5 class="text-primary">Janeiro 2025</h5>
+                    </div>
+                    <ul class="schedule-list">
+                        <li>
+                            <i class="fas fa-tv text-primary me-2"></i>
+                            <span>TV Cidade - Reportagem sobre preparação</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-radio text-primary me-2"></i>
+                            <span>Rádio FM 94.1 - Entrevista com diretor</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-newspaper text-primary me-2"></i>
+                            <span>Diário do Nordeste - Artigo sobre Lei Rouanet</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <div class="coverage-schedule">
+                    <div class="schedule-header">
+                        <h5 class="text-primary">Fevereiro 2025</h5>
+                    </div>
+                    <ul class="schedule-list">
+                        <li>
+                            <i class="fas fa-tv text-primary me-2"></i>
+                            <span>TV Jangadeiro - Especial sobre elenco</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-globe text-primary me-2"></i>
+                            <span>Portal G1 - Cobertura dos ensaios</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-podcast text-primary me-2"></i>
+                            <span>Podcast Cultura Viva - Episódio especial</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Depoimentos -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Depoimentos da Mídia</h2>
+                <p class="section-subtitle">
+                    O que profissionais da comunicação dizem sobre o projeto.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "Um projeto que demonstra a força da cultura local e 
+                            a importância da arte para a comunidade. É inspirador 
+                            ver como o teatro pode unir pessoas."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>Maria Silva</h6>
+                        <small class="text-muted">Repórter - TV Cidade</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "A cobertura deste projeto é sempre um prazer. A qualidade 
+                            artística e o impacto social são evidentes em cada edição."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>João Santos</h6>
+                        <small class="text-muted">Editor - Diário do Nordeste</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>
+                            "Um exemplo de como a Lei Rouanet pode transformar 
+                            comunidades através da cultura. Projeto exemplar!"
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h6>Ana Costa</h6>
+                        <small class="text-muted">Produtora - Rádio FM 94.1</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Acompanhe Nossa Cobertura</h2>
+                <p class="lead mb-4">
+                    Siga-nos nas redes sociais e acompanhe todas as novidades, 
+                    coberturas midiáticas e atualizações do projeto.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="#" class="btn btn-light btn-lg w-100">
+                            <i class="fab fa-facebook-f me-2"></i>Facebook
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="#" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fab fa-instagram me-2"></i>Instagram
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="#" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fab fa-youtube me-2"></i>YouTube
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+.media-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.media-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.media-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.media-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.media-card:hover .media-image img {
+    transform: scale(1.05);
+}
+
+.media-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.7) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.media-card:hover .media-overlay {
+    opacity: 1;
+}
+
+.media-type {
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.media-content {
+    padding: 1.5rem;
+}
+
+.media-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.media-logo {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.media-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.media-logo img {
+    max-height: 60px;
+    max-width: 100%;
+    filter: grayscale(100%);
+    transition: var(--transition);
+}
+
+.media-logo:hover img {
+    filter: grayscale(0%);
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 2rem 1rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.coverage-schedule {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.schedule-header {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 1rem;
+    text-align: center;
+}
+
+.schedule-list {
+    list-style: none;
+    padding: 1.5rem;
+    margin: 0;
+}
+
+.schedule-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+.schedule-list li:last-child {
+    border-bottom: none;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.testimonial-content {
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-content p {
+    font-style: italic;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.testimonial-content p:before {
+    content: '"';
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 2rem;
+    color: var(--primary-color);
+    font-family: serif;
+}
+
+.testimonial-author {
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .media-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .media-meta .btn {
+        align-self: stretch;
+        text-align: center;
+    }
+}
+</style>
+{% endblock %}
+
+

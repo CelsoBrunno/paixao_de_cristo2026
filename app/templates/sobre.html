@@ -1,0 +1,442 @@
+{% extends "base.html" %}
+
+{% block title %}Sobre o Projeto - Paixão de Cristo de Maracanaú{% endblock %}
+
+{% block description %}Conheça a história do projeto Paixão de Cristo de Maracanaú, seus 46 anos de tradição, reconhecimento público e crescimento contínuo do público.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section" style="padding: 4rem 0 2rem;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1 class="hero-title">Sobre o Projeto</h1>
+                <p class="hero-subtitle">46 anos de tradição, arte e cultura em Maracanaú</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Nossa História -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Nossa História</h2>
+                <div class="timeline">
+                    <div class="timeline-item mb-4">
+                        <div class="timeline-marker">
+                            <i class="fas fa-school text-primary"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 class="h5">1987 - O Início</h4>
+                            <p>
+                                Tudo começou como uma gincana escolar, quando um grupo de estudantes 
+                                decidiu encenar a Paixão de Cristo como parte das atividades educativas. 
+                                O sucesso foi imediato e o projeto começou a crescer.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item mb-4">
+                        <div class="timeline-marker">
+                            <i class="fas fa-city text-primary"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 class="h5">2018 - Reconhecimento Municipal</h4>
+                            <p>
+                                A Lei Municipal nº 2.710/2018 reconheceu oficialmente o projeto 
+                                como patrimônio cultural de Maracanaú, consolidando sua importância 
+                                para a identidade cultural da cidade.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item mb-4">
+                        <div class="timeline-marker">
+                            <i class="fas fa-award text-primary"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 class="h5">2025 - Lei de Incentivo à Cultura</h4>
+                            <p>
+                                Aprovação no Programa Nacional de Apoio à Cultura (PRONAC 255599), 
+                                permitindo captação de recursos via Lei Rouanet e ampliando 
+                                significativamente o alcance do projeto.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/historia.jpg') }}" 
+                     alt="História do projeto Paixão de Cristo de Maracanaú ao longo dos anos" 
+                     class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reconhecimento Público -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Reconhecimento Público</h2>
+                <p class="section-subtitle">
+                    O projeto tem sido reconhecido por diversas instâncias e tem 
+                    demonstrado seu impacto positivo na comunidade.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-gavel fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Lei Municipal nº 2.710/2018</h5>
+                        <p class="card-text">
+                            Reconhecimento oficial como patrimônio cultural de Maracanaú, 
+                            garantindo apoio institucional e valorização do projeto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-certificate fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">PRONAC 255599</h5>
+                        <p class="card-text">
+                            Aprovação no Programa Nacional de Apoio à Cultura, 
+                            permitindo captação de recursos via Lei Rouanet.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-heart fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Reconhecimento da Comunidade</h5>
+                        <p class="card-text">
+                            Mais de 30.000 pessoas participam anualmente do evento, 
+                            demonstrando o carinho e apoio da população.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Crescimento do Público -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Crescimento do Público</h2>
+                <p class="mb-4">
+                    O projeto tem demonstrado crescimento consistente no número de participantes, 
+                    refletindo o aumento do interesse da comunidade e a melhoria da qualidade 
+                    das apresentações.
+                </p>
+                
+                <!-- Gráfico de crescimento - será implementado com Chart.js ou similar -->
+                <div class="growth-chart mb-4">
+                    <canvas id="audienceChart" width="400" height="200"></canvas>
+                </div>
+                
+                <div class="row">
+                    <div class="col-6">
+                        <div class="stat-box text-center">
+                            <h3 class="text-primary">30.000+</h3>
+                            <p class="mb-0">Público Atual</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="stat-box text-center">
+                            <h3 class="text-primary">15%</h3>
+                            <p class="mb-0">Crescimento Anual</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4">Fatores do Crescimento</h3>
+                
+                <div class="growth-factors">
+                    <div class="factor-item mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="factor-icon me-3">
+                                <i class="fas fa-theater-masks text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="h6 mb-1">Qualidade Artística</h5>
+                                <p class="text-muted mb-0">Investimento em produção e elenco profissional</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="factor-item mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="factor-icon me-3">
+                                <i class="fas fa-universal-access text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="h6 mb-1">Acessibilidade</h5>
+                                <p class="text-muted mb-0">Evento 100% gratuito e acessível para todos</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="factor-item mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="factor-icon me-3">
+                                <i class="fas fa-bullhorn text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="h6 mb-1">Divulgação</h5>
+                                <p class="text-muted mb-0">Ampla divulgação através de diversos canais</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="factor-item mb-3">
+                        <div class="d-flex align-items-center">
+                            <div class="factor-icon me-3">
+                                <i class="fas fa-users text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="h6 mb-1">Participação Comunitária</h5>
+                                <p class="text-muted mb-0">Envolvimento crescente da comunidade local</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Missão, Visão e Valores -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Nossos Pilares</h2>
+                <p class="section-subtitle">
+                    Os princípios que guiam o projeto e garantem sua continuidade 
+                    e crescimento ao longo dos anos.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-bullseye fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Missão</h5>
+                        <p class="card-text">
+                            Promover a arte e a cultura através da encenação da Paixão de Cristo, 
+                            democratizando o acesso à cultura e fortalecendo a identidade 
+                            cultural de Maracanaú.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-eye fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Visão</h5>
+                        <p class="card-text">
+                            Ser reconhecido como o maior evento cultural de Maracanaú, 
+                            referência em produção teatral e promoção da arte, 
+                            contribuindo para o desenvolvimento cultural da região.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <i class="fas fa-heart fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Valores</h5>
+                        <p class="card-text">
+                            Respeito, inclusão, qualidade artística, democratização da cultura, 
+                            tradição e inovação, compromisso com a comunidade e 
+                            transparência na gestão dos recursos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Impacto Social -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Impacto Social</h2>
+                <p class="mb-4">
+                    O projeto vai além da apresentação artística, gerando impactos 
+                    positivos em diversas áreas da sociedade.
+                </p>
+                
+                <div class="impact-list">
+                    <div class="impact-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-graduation-cap text-primary me-3 mt-1"></i>
+                            <div>
+                                <h5 class="h6 mb-1">Educação</h5>
+                                <p class="text-muted mb-0">
+                                    Formação artística de jovens e adultos através dos cursos 
+                                    de iniciação teatral.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-briefcase text-primary me-3 mt-1"></i>
+                            <div>
+                                <h5 class="h6 mb-1">Economia Local</h5>
+                                <p class="text-muted mb-0">
+                                    Movimentação da economia local através da feira livre 
+                                    e serviços relacionados ao evento.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-users text-primary me-3 mt-1"></i>
+                            <div>
+                                <h5 class="h6 mb-1">Inclusão Social</h5>
+                                <p class="text-muted mb-0">
+                                    Evento gratuito que promove a inclusão e democratização 
+                                    do acesso à cultura.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="impact-item mb-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-star text-primary me-3 mt-1"></i>
+                            <div>
+                                <h5 class="h6 mb-1">Identidade Cultural</h5>
+                                <p class="text-muted mb-0">
+                                    Fortalecimento da identidade cultural local e 
+                                    preservação das tradições.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/impacto-social.jpg') }}" 
+                     alt="Impacto social do projeto na comunidade de Maracanaú" 
+                     class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Faça Parte Desta História</h2>
+                <p class="lead mb-4">
+                    Seja como patrocinador, artista ou público, você pode contribuir 
+                    para a continuidade e crescimento deste projeto que é patrimônio 
+                    cultural de Maracanaú.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.patrocinador') }}" class="btn btn-light btn-lg w-100">
+                            <i class="fas fa-handshake me-2"></i>Seja um Patrocinador
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-envelope me-2"></i>Entre em Contato
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-calendar-alt me-2"></i>Evento 2026
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Gráfico de crescimento do público
+    const ctx = document.getElementById('audienceChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['2019', '2020', '2021', '2022', '2023', '2024', '2025'],
+            datasets: [{
+                label: 'Público (mil pessoas)',
+                data: [18, 15, 20, 22, 25, 28, 30],
+                borderColor: '#8B0000',
+                backgroundColor: 'rgba(139, 0, 0, 0.1)',
+                tension: 0.4,
+                fill: true
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    display: false
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    title: {
+                        display: true,
+                        text: 'Público (mil pessoas)'
+                    }
+                },
+                x: {
+                    title: {
+                        display: true,
+                        text: 'Ano'
+                    }
+                }
+            }
+        }
+    });
+});
+</script>
+{% endblock %}
+
+

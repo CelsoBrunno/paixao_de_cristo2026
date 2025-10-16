@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>{% block title %}Paixão de Cristo de Maracanaú - O Maior Espetáculo a Céu Aberto da Região{% endblock %}</title>
+    <meta name="description" content="{% block description %}Projeto cultural aprovado na Lei de Incentivo à Cultura (PRONAC 255599). 46 anos de tradição, público de 30.000 pessoas. Evento gratuito em Maracanaú-CE.{% endblock %}">
+    <meta name="keywords" content="Paixão de Cristo, Maracanaú, Lei Rouanet, PRONAC 255599, evento cultural, espetáculo, teatro, cultura">
+    <meta name="author" content="Paixão de Cristo de Maracanaú">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="{% block og_title %}Paixão de Cristo de Maracanaú{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}O Maior Espetáculo a Céu Aberto da Região - 46 anos de tradição{% endblock %}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ request.url }}">
+    <meta property="og:image" content="{{ url_for('static', filename='images/og-image.jpg') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/favicon.ico') }}">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="visually-hidden-focusable">Pular para o conteúdo principal</a>
+    
+    <!-- Header -->
+    <header role="banner">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" role="navigation" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="{{ url_for('main.index') }}" aria-label="Paixão de Cristo de Maracanaú - Página inicial">
+                    <i class="fas fa-cross me-2"></i>
+                    Paixão de Cristo
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.index') }}" aria-current="{% if request.endpoint == 'main.index' %}page{% endif %}">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.sobre') }}" aria-current="{% if request.endpoint == 'main.sobre' %}page{% endif %}">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.evento_2026') }}" aria-current="{% if request.endpoint == 'main.evento_2026' %}page{% endif %}">Evento 2026</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="atividadesDropdown" role="button" 
+                               data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">
+                                Atividades
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="atividadesDropdown">
+                                <li><a class="dropdown-item" href="{{ url_for('main.espetaculo') }}">O Espetáculo Cênico</a></li>
+                                <li><a class="dropdown-item" href="{{ url_for('main.festival') }}">Festival de Música</a></li>
+                                <li><a class="dropdown-item" href="{{ url_for('main.formacao') }}">Formação Artística</a></li>
+                                <li><a class="dropdown-item" href="{{ url_for('main.feira') }}">Feira Livre</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.na_midia') }}" aria-current="{% if request.endpoint == 'main.na_midia' %}page{% endif %}">Na Mídia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.patrocinador') }}" aria-current="{% if request.endpoint == 'main.patrocinador' %}page{% endif %}">Seja um Patrocinador</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ url_for('main.contato') }}" aria-current="{% if request.endpoint == 'main.contato' %}page{% endif %}">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="flash-messages" role="alert" aria-live="polite">
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ 'danger' if category == 'error' else 'success' }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+                    </div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <!-- Informações do Projeto -->
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-primary mb-3">Paixão de Cristo de Maracanaú</h5>
+                    <p class="mb-3">O maior espetáculo a céu aberto da região, com 46 anos de tradição e público de 30.000 pessoas.</p>
+                    <div class="d-flex gap-3">
+                        <a href="https://www.facebook.com" class="text-light" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook-f fs-5"></i>
+                        </a>
+                        <a href="https://www.instagram.com" class="text-light" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram fs-5"></i>
+                        </a>
+                        <a href="https://www.youtube.com" class="text-light" aria-label="YouTube" target="_blank" rel="noopener">
+                            <i class="fab fa-youtube fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="text-primary mb-3">Links Rápidos</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="{{ url_for('main.sobre') }}" class="text-light text-decoration-none">Sobre o Projeto</a></li>
+                        <li><a href="{{ url_for('main.evento_2026') }}" class="text-light text-decoration-none">Evento 2026</a></li>
+                        <li><a href="{{ url_for('main.patrocinador') }}" class="text-light text-decoration-none">Seja um Patrocinador</a></li>
+                        <li><a href="{{ url_for('main.contato') }}" class="text-light text-decoration-none">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Atividades -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="text-primary mb-3">Atividades</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="{{ url_for('main.espetaculo') }}" class="text-light text-decoration-none">Espetáculo Cênico</a></li>
+                        <li><a href="{{ url_for('main.festival') }}" class="text-light text-decoration-none">Festival de Música</a></li>
+                        <li><a href="{{ url_for('main.formacao') }}" class="text-light text-decoration-none">Formação Artística</a></li>
+                        <li><a href="{{ url_for('main.feira') }}" class="text-light text-decoration-none">Feira Livre</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-lg-4 mb-4">
+                    <h6 class="text-primary mb-3">Contato</h6>
+                    <div class="mb-2">
+                        <i class="fas fa-user me-2"></i>
+                        <span>Bruno Paixão de Cristo</span>
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        <a href="tel:+5585999999999" class="text-light text-decoration-none">(85) 99999-9999</a>
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>
+                        <a href="mailto:contato@paixaodecristomaracanau.com.br" class="text-light text-decoration-none">contato@paixaodecristomaracanau.com.br</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logomarcas Obrigatórias da Lei Rouanet -->
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-3">
+                    <p class="mb-2 fw-bold">Projeto realizado com o apoio da Lei de Incentivo à Cultura</p>
+                    <p class="mb-0 text-muted">PRONAC 255599</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex justify-content-lg-end gap-3 flex-wrap">
+                        <!-- Logomarcas oficiais - serão substituídas pelas imagens reais -->
+                        <img src="{{ url_for('static', filename='images/logo-pronac.png') }}" 
+                             alt="Logo PRONAC - Programa Nacional de Apoio à Cultura" 
+                             class="footer-logo" style="height: 40px;">
+                        <img src="{{ url_for('static', filename='images/logo-minc.png') }}" 
+                             alt="Logo Ministério da Cultura" 
+                             class="footer-logo" style="height: 40px;">
+                        <img src="{{ url_for('static', filename='images/logo-governo-federal.png') }}" 
+                             alt="Logo Governo Federal" 
+                             class="footer-logo" style="height: 40px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <hr class="my-3">
+            <div class="text-center">
+                <p class="mb-0 text-muted">
+                    &copy; 2025 Paixão de Cristo de Maracanaú. Todos os direitos reservados.
+                </p>
+                <p class="mb-0 text-muted small">
+                    Desenvolvido com ❤️ para a cultura de Maracanaú
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

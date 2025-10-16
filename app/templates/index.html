@@ -1,0 +1,345 @@
+{% extends "base.html" %}
+
+{% block title %}Paixão de Cristo de Maracanaú - O Maior Espetáculo a Céu Aberto da Região{% endblock %}
+
+{% block description %}Projeto cultural aprovado na Lei de Incentivo à Cultura (PRONAC 255599). 46 anos de tradição, público de 30.000 pessoas. Evento gratuito em Maracanaú-CE.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6 hero-content">
+                <h1 class="hero-title">Paixão de Cristo de Maracanaú</h1>
+                <p class="hero-subtitle">O Maior Espetáculo a Céu Aberto da Região</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">46</span>
+                        <span class="stat-label">Anos de Tradição</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">30.000</span>
+                        <span class="stat-label">Público Anual</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Gratuito</span>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="{{ url_for('main.patrocinador') }}" class="btn btn-primary btn-lg me-3" role="button">
+                        <i class="fas fa-handshake me-2"></i>Seja um Patrocinador
+                    </a>
+                    <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-light btn-lg" role="button">
+                        <i class="fas fa-calendar-alt me-2"></i>Evento 2026
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="{{ url_for('static', filename='images/hero-image.jpg') }}" 
+                     alt="Render 3D do evento Paixão de Cristo de Maracanaú 2026" 
+                     class="img-fluid rounded shadow-lg" 
+                     style="max-height: 500px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Sobre o Projeto -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Sobre o Projeto</h2>
+                <p class="section-subtitle">
+                    Aprovado na Lei de Incentivo à Cultura, o projeto "Paixão de Cristo de Maracanaú" 
+                    é um dos maiores eventos culturais da região, promovendo arte, cultura e tradição 
+                    há mais de quatro décadas.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-history fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Nossa História</h5>
+                        <p class="card-text">
+                            Desde 1987, quando começou como uma gincana escolar, o projeto cresceu 
+                            e se tornou um dos maiores espetáculos da região, reconhecido pela 
+                            Lei Municipal nº 2.710/2018.
+                        </p>
+                        <a href="{{ url_for('main.sobre') }}" class="btn btn-outline-primary">
+                            Conheça Nossa História
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-users fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Reconhecimento Público</h5>
+                        <p class="card-text">
+                            Com público crescente a cada edição, o evento atrai mais de 30.000 
+                            pessoas e é considerado patrimônio cultural de Maracanaú, 
+                            promovendo inclusão e democratização da cultura.
+                        </p>
+                        <a href="{{ url_for('main.sobre') }}" class="btn btn-outline-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card h-100 text-center">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-chart-line fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="card-title">Crescimento Contínuo</h5>
+                        <p class="card-text">
+                            O projeto tem demonstrado crescimento consistente no público, 
+                            com investimentos em estrutura, qualidade artística e 
+                            acessibilidade, sempre mantendo o acesso gratuito.
+                        </p>
+                        <a href="{{ url_for('main.evento_2026') }}" class="btn btn-outline-primary">
+                            Evento 2026
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Evento 2026 -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title text-start">Evento 2026</h2>
+                <h3 class="h4 text-primary mb-4">2 e 3 de Abril de 2026</h3>
+                
+                <div class="mb-4">
+                    <h4 class="h5">📍 Local</h4>
+                    <p>Maracanaú - Ceará<br>
+                    <small class="text-muted">Local específico a ser definido</small></p>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="h5">🎭 Atividades Principais</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-theater-masks text-primary me-2"></i>
+                            <strong>Espetáculo Cênico:</strong> A Paixão de Cristo
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-music text-primary me-2"></i>
+                            <strong>Festival de Música:</strong> Artistas locais
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-graduation-cap text-primary me-2"></i>
+                            <strong>Formação Artística:</strong> Cursos de teatro
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-store text-primary me-2"></i>
+                            <strong>Feira Livre:</strong> Produtores e artesãos
+                        </li>
+                    </ul>
+                </div>
+                
+                <a href="{{ url_for('main.evento_2026') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-info-circle me-2"></i>Detalhes do Evento
+                </a>
+            </div>
+            
+            <div class="col-lg-6">
+                <img src="{{ url_for('static', filename='images/evento-2026.jpg') }}" 
+                     alt="Planta 3D do evento Paixão de Cristo de Maracanaú 2026" 
+                     class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Nossas Atividades -->
+<section class="section bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Nossas Atividades</h2>
+                <p class="section-subtitle">
+                    O projeto oferece diversas atividades culturais que promovem arte, 
+                    educação e entretenimento para toda a comunidade.
+                </p>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="{{ url_for('static', filename='images/espetaculo.jpg') }}" 
+                         class="card-img-top" 
+                         alt="Espetáculo cênico da Paixão de Cristo">
+                    <div class="card-body">
+                        <h5 class="card-title">O Espetáculo Cênico</h5>
+                        <p class="card-text">
+                            A atração principal do evento, com uma montagem teatral 
+                            profissional da Paixão de Cristo, envolvendo dezenas de atores 
+                            e uma produção de alta qualidade.
+                        </p>
+                        <a href="{{ url_for('main.espetaculo') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="{{ url_for('static', filename='images/festival.jpg') }}" 
+                         class="card-img-top" 
+                         alt="Festival de música com artistas locais">
+                    <div class="card-body">
+                        <h5 class="card-title">Festival de Música</h5>
+                        <p class="card-text">
+                            Palco dedicado aos talentos musicais locais, promovendo 
+                            a música regional e oferecendo espaço para artistas 
+                            independentes se apresentarem.
+                        </p>
+                        <a href="{{ url_for('main.festival') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="{{ url_for('static', filename='images/formacao.jpg') }}" 
+                         class="card-img-top" 
+                         alt="Cursos de formação artística e teatral">
+                    <div class="card-body">
+                        <h5 class="card-title">Formação Artística</h5>
+                        <p class="card-text">
+                            Cursos de iniciação teatral para jovens e adultos, 
+                            promovendo a educação através da arte e 
+                            desenvolvendo talentos locais.
+                        </p>
+                        <a href="{{ url_for('main.formacao') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="{{ url_for('static', filename='images/feira.jpg') }}" 
+                         class="card-img-top" 
+                         alt="Feira livre com produtores e artesãos">
+                    <div class="card-body">
+                        <h5 class="card-title">Feira Livre</h5>
+                        <p class="card-text">
+                            Espaço para produtores locais e artesãos exporem 
+                            seus trabalhos, promovendo a economia criativa 
+                            e o empreendedorismo local.
+                        </p>
+                        <a href="{{ url_for('main.feira') }}" class="btn btn-primary">
+                            Saiba Mais
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lei de Incentivo à Cultura -->
+<section class="section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title">Aprovado na Lei de Incentivo à Cultura</h2>
+                <p class="section-subtitle">
+                    O projeto é aprovado no Programa Nacional de Apoio à Cultura (PRONAC 255599), 
+                    oferecendo benefícios fiscais para empresas patrocinadoras.
+                </p>
+                
+                <div class="row mt-5">
+                    <div class="col-lg-4 mb-4">
+                        <div class="text-center">
+                            <i class="fas fa-percentage fa-3x text-primary mb-3"></i>
+                            <h5>Isenção Fiscal</h5>
+                            <p class="text-muted">Dedução integral no Imposto de Renda (IRPJ)</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="text-center">
+                            <i class="fas fa-money-bill-wave fa-3x text-primary mb-3"></i>
+                            <h5>Valor Disponível</h5>
+                            <p class="text-muted">R$ 499.554,00 para captação</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <div class="text-center">
+                            <i class="fas fa-bullhorn fa-3x text-primary mb-3"></i>
+                            <h5>Marketing de Marca</h5>
+                            <p class="text-muted">Visibilidade em todas as estruturas</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="{{ url_for('main.patrocinador') }}" class="btn btn-primary btn-lg">
+                    <i class="fas fa-handshake me-2"></i>Seja um Patrocinador
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Final -->
+<section class="section bg-primary text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-white mb-4">Participe do Maior Evento Cultural de Maracanaú</h2>
+                <p class="lead mb-4">
+                    Seja como patrocinador, artista ou público, você é parte fundamental 
+                    desta tradição que une arte, cultura e comunidade.
+                </p>
+                
+                <div class="row">
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.patrocinador') }}" class="btn btn-light btn-lg w-100">
+                            <i class="fas fa-handshake me-2"></i>Patrocinar
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.contato') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-envelope me-2"></i>Contatar
+                        </a>
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <a href="{{ url_for('main.na_midia') }}" class="btn btn-outline-light btn-lg w-100">
+                            <i class="fas fa-newspaper me-2"></i>Na Mídia
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+
